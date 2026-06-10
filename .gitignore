@@ -6,6 +6,7 @@ dist/
 wheels/
 *.egg-info
 game_stat.jsonl
+game_event.jsonl
 
 # Virtual environments
 .venv
